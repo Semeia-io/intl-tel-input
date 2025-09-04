@@ -21,24 +21,26 @@ var allCountries = [
     "93"
   ],
   [
-    "Albania",
+    "Albanie",
     "al",
     "355"
   ],
   [
-    "Algeria",
+    "Algérie",
     "dz",
     "213"
   ],
   [
-    "American Samoa",
+    "Samoa américaines",
     "as",
     "1",
     5,
-    ["684"]
+    [
+      "684"
+    ]
   ],
   [
-    "Andorra",
+    "Andorre",
     "ad",
     "376"
   ],
@@ -52,22 +54,26 @@ var allCountries = [
     "ai",
     "1",
     6,
-    ["264"]
+    [
+      "264"
+    ]
   ],
   [
-    "Antigua & Barbuda",
+    "Antigua-et-Barbuda",
     "ag",
     "1",
     7,
-    ["268"]
+    [
+      "268"
+    ]
   ],
   [
-    "Argentina",
+    "Argentine",
     "ar",
     "54"
   ],
   [
-    "Armenia",
+    "Arménie",
     "am",
     "374"
   ],
@@ -77,23 +83,23 @@ var allCountries = [
     "297"
   ],
   [
-    "Ascension Island",
+    "Île de l’Ascension",
     "ac",
     "247"
   ],
   [
-    "Australia",
+    "Australie",
     "au",
     "61",
     0
   ],
   [
-    "Austria",
+    "Autriche",
     "at",
     "43"
   ],
   [
-    "Azerbaijan",
+    "Azerbaïdjan",
     "az",
     "994"
   ],
@@ -102,10 +108,12 @@ var allCountries = [
     "bs",
     "1",
     8,
-    ["242"]
+    [
+      "242"
+    ]
   ],
   [
-    "Bahrain",
+    "Bahreïn",
     "bh",
     "973"
   ],
@@ -115,19 +123,21 @@ var allCountries = [
     "880"
   ],
   [
-    "Barbados",
+    "Barbade",
     "bb",
     "1",
     9,
-    ["246"]
+    [
+      "246"
+    ]
   ],
   [
-    "Belarus",
+    "Biélorussie",
     "by",
     "375"
   ],
   [
-    "Belgium",
+    "Belgique",
     "be",
     "32"
   ],
@@ -137,29 +147,31 @@ var allCountries = [
     "501"
   ],
   [
-    "Benin",
+    "Bénin",
     "bj",
     "229"
   ],
   [
-    "Bermuda",
+    "Bermudes",
     "bm",
     "1",
     10,
-    ["441"]
+    [
+      "441"
+    ]
   ],
   [
-    "Bhutan",
+    "Bhoutan",
     "bt",
     "975"
   ],
   [
-    "Bolivia",
+    "Bolivie",
     "bo",
     "591"
   ],
   [
-    "Bosnia & Herzegovina",
+    "Bosnie-Herzégovine",
     "ba",
     "387"
   ],
@@ -169,21 +181,23 @@ var allCountries = [
     "267"
   ],
   [
-    "Brazil",
+    "Brésil",
     "br",
     "55"
   ],
   [
-    "British Indian Ocean Territory",
+    "Territoire britannique de l’océan Indien",
     "io",
     "246"
   ],
   [
-    "British Virgin Islands",
+    "Îles Vierges britanniques",
     "vg",
     "1",
     11,
-    ["284"]
+    [
+      "284"
+    ]
   ],
   [
     "Brunei",
@@ -191,7 +205,7 @@ var allCountries = [
     "673"
   ],
   [
-    "Bulgaria",
+    "Bulgarie",
     "bg",
     "359"
   ],
@@ -206,12 +220,12 @@ var allCountries = [
     "257"
   ],
   [
-    "Cambodia",
+    "Cambodge",
     "kh",
     "855"
   ],
   [
-    "Cameroon",
+    "Cameroun",
     "cm",
     "237"
   ],
@@ -220,83 +234,148 @@ var allCountries = [
     "ca",
     "1",
     1,
-    ["204", "226", "236", "249", "250", "263", "289", "306", "343", "354", "365", "367", "368", "382", "387", "403", "416", "418", "428", "431", "437", "438", "450", "584", "468", "474", "506", "514", "519", "548", "579", "581", "584", "587", "604", "613", "639", "647", "672", "683", "705", "709", "742", "753", "778", "780", "782", "807", "819", "825", "867", "873", "902", "905"]
+    [
+      "204",
+      "226",
+      "236",
+      "249",
+      "250",
+      "263",
+      "289",
+      "306",
+      "343",
+      "354",
+      "365",
+      "367",
+      "368",
+      "382",
+      "387",
+      "403",
+      "416",
+      "418",
+      "428",
+      "431",
+      "437",
+      "438",
+      "450",
+      "584",
+      "468",
+      "474",
+      "506",
+      "514",
+      "519",
+      "548",
+      "579",
+      "581",
+      "584",
+      "587",
+      "604",
+      "613",
+      "639",
+      "647",
+      "672",
+      "683",
+      "705",
+      "709",
+      "742",
+      "753",
+      "778",
+      "780",
+      "782",
+      "807",
+      "819",
+      "825",
+      "867",
+      "873",
+      "902",
+      "905"
+    ]
   ],
   [
-    "Cape Verde",
+    "Cap-Vert",
     "cv",
     "238"
   ],
   [
-    "Caribbean Netherlands",
+    "Pays-Bas caribéens",
     "bq",
     "599",
     1,
-    ["3", "4", "7"]
+    [
+      "3",
+      "4",
+      "7"
+    ]
   ],
   [
-    "Cayman Islands",
+    "Îles Caïmans",
     "ky",
     "1",
     12,
-    ["345"]
+    [
+      "345"
+    ]
   ],
   [
-    "Central African Republic",
+    "République centrafricaine",
     "cf",
     "236"
   ],
   [
-    "Chad",
+    "Tchad",
     "td",
     "235"
   ],
   [
-    "Chile",
+    "Chili",
     "cl",
     "56"
   ],
   [
-    "China",
+    "Chine",
     "cn",
     "86"
   ],
   [
-    "Christmas Island",
+    "Île Christmas",
     "cx",
     "61",
     2,
-    ["89164"]
+    [
+      "89164"
+    ]
   ],
   [
-    "Cocos (Keeling) Islands",
+    "Îles Cocos",
     "cc",
     "61",
     1,
-    ["89162"]
+    [
+      "89162"
+    ]
   ],
   [
-    "Colombia",
+    "Colombie",
     "co",
     "57"
   ],
   [
-    "Comoros",
+    "Comores",
     "km",
     "269"
   ],
   [
-    "Congo - Brazzaville",
+    "Congo-Brazzaville",
     "cg",
     "242"
   ],
   [
-    "Congo - Kinshasa",
+    "Congo-Kinshasa",
     "cd",
     "243"
   ],
   [
-    "Cook Islands",
+    "Îles Cook",
     "ck",
     "682"
   ],
@@ -311,7 +390,7 @@ var allCountries = [
     "225"
   ],
   [
-    "Croatia",
+    "Croatie",
     "hr",
     "385"
   ],
@@ -327,17 +406,17 @@ var allCountries = [
     0
   ],
   [
-    "Cyprus",
+    "Chypre",
     "cy",
     "357"
   ],
   [
-    "Czech Republic",
+    "Tchéquie",
     "cz",
     "420"
   ],
   [
-    "Denmark",
+    "Danemark",
     "dk",
     "45"
   ],
@@ -347,46 +426,52 @@ var allCountries = [
     "253"
   ],
   [
-    "Dominica",
+    "Dominique",
     "dm",
     "1",
     13,
-    ["767"]
+    [
+      "767"
+    ]
   ],
   [
-    "Dominican Republic",
+    "République dominicaine",
     "do",
     "1",
     2,
-    ["809", "829", "849"]
+    [
+      "809",
+      "829",
+      "849"
+    ]
   ],
   [
-    "Ecuador",
+    "Équateur",
     "ec",
     "593"
   ],
   [
-    "Egypt",
+    "Égypte",
     "eg",
     "20"
   ],
   [
-    "El Salvador",
+    "Salvador",
     "sv",
     "503"
   ],
   [
-    "Equatorial Guinea",
+    "Guinée équatoriale",
     "gq",
     "240"
   ],
   [
-    "Eritrea",
+    "Érythrée",
     "er",
     "291"
   ],
   [
-    "Estonia",
+    "Estonie",
     "ee",
     "372"
   ],
@@ -396,27 +481,27 @@ var allCountries = [
     "268"
   ],
   [
-    "Ethiopia",
+    "Éthiopie",
     "et",
     "251"
   ],
   [
-    "Falkland Islands",
+    "Îles Malouines",
     "fk",
     "500"
   ],
   [
-    "Faroe Islands",
+    "Îles Féroé",
     "fo",
     "298"
   ],
   [
-    "Fiji",
+    "Fidji",
     "fj",
     "679"
   ],
   [
-    "Finland",
+    "Finlande",
     "fi",
     "358",
     0
@@ -427,12 +512,12 @@ var allCountries = [
     "33"
   ],
   [
-    "French Guiana",
+    "Guyane française",
     "gf",
     "594"
   ],
   [
-    "French Polynesia",
+    "Polynésie française",
     "pf",
     "689"
   ],
@@ -442,17 +527,17 @@ var allCountries = [
     "241"
   ],
   [
-    "Gambia",
+    "Gambie",
     "gm",
     "220"
   ],
   [
-    "Georgia",
+    "Géorgie",
     "ge",
     "995"
   ],
   [
-    "Germany",
+    "Allemagne",
     "de",
     "49"
   ],
@@ -467,21 +552,23 @@ var allCountries = [
     "350"
   ],
   [
-    "Greece",
+    "Grèce",
     "gr",
     "30"
   ],
   [
-    "Greenland",
+    "Groenland",
     "gl",
     "299"
   ],
   [
-    "Grenada",
+    "Grenade",
     "gd",
     "1",
     14,
-    ["473"]
+    [
+      "473"
+    ]
   ],
   [
     "Guadeloupe",
@@ -494,7 +581,9 @@ var allCountries = [
     "gu",
     "1",
     15,
-    ["671"]
+    [
+      "671"
+    ]
   ],
   [
     "Guatemala",
@@ -502,19 +591,24 @@ var allCountries = [
     "502"
   ],
   [
-    "Guernsey",
+    "Guernesey",
     "gg",
     "44",
     1,
-    ["1481", "7781", "7839", "7911"]
+    [
+      "1481",
+      "7781",
+      "7839",
+      "7911"
+    ]
   ],
   [
-    "Guinea",
+    "Guinée",
     "gn",
     "224"
   ],
   [
-    "Guinea-Bissau",
+    "Guinée-Bissau",
     "gw",
     "245"
   ],
@@ -524,7 +618,7 @@ var allCountries = [
     "592"
   ],
   [
-    "Haiti",
+    "Haïti",
     "ht",
     "509"
   ],
@@ -539,22 +633,22 @@ var allCountries = [
     "852"
   ],
   [
-    "Hungary",
+    "Hongrie",
     "hu",
     "36"
   ],
   [
-    "Iceland",
+    "Islande",
     "is",
     "354"
   ],
   [
-    "India",
+    "Inde",
     "in",
     "91"
   ],
   [
-    "Indonesia",
+    "Indonésie",
     "id",
     "62"
   ],
@@ -564,42 +658,51 @@ var allCountries = [
     "98"
   ],
   [
-    "Iraq",
+    "Irak",
     "iq",
     "964"
   ],
   [
-    "Ireland",
+    "Irlande",
     "ie",
     "353"
   ],
   [
-    "Isle of Man",
+    "Île de Man",
     "im",
     "44",
     2,
-    ["1624", "74576", "7524", "7924", "7624"]
+    [
+      "1624",
+      "74576",
+      "7524",
+      "7924",
+      "7624"
+    ]
   ],
   [
-    "Israel",
+    "Israël",
     "il",
     "972"
   ],
   [
-    "Italy",
+    "Italie",
     "it",
     "39",
     0
   ],
   [
-    "Jamaica",
+    "Jamaïque",
     "jm",
     "1",
     4,
-    ["876", "658"]
+    [
+      "876",
+      "658"
+    ]
   ],
   [
-    "Japan",
+    "Japon",
     "jp",
     "81"
   ],
@@ -608,10 +711,17 @@ var allCountries = [
     "je",
     "44",
     3,
-    ["1534", "7509", "7700", "7797", "7829", "7937"]
+    [
+      "1534",
+      "7509",
+      "7700",
+      "7797",
+      "7829",
+      "7937"
+    ]
   ],
   [
-    "Jordan",
+    "Jordanie",
     "jo",
     "962"
   ],
@@ -620,7 +730,10 @@ var allCountries = [
     "kz",
     "7",
     1,
-    ["33", "7"]
+    [
+      "33",
+      "7"
+    ]
   ],
   [
     "Kenya",
@@ -638,12 +751,12 @@ var allCountries = [
     "383"
   ],
   [
-    "Kuwait",
+    "Koweït",
     "kw",
     "965"
   ],
   [
-    "Kyrgyzstan",
+    "Kirghizstan",
     "kg",
     "996"
   ],
@@ -653,12 +766,12 @@ var allCountries = [
     "856"
   ],
   [
-    "Latvia",
+    "Lettonie",
     "lv",
     "371"
   ],
   [
-    "Lebanon",
+    "Liban",
     "lb",
     "961"
   ],
@@ -673,7 +786,7 @@ var allCountries = [
     "231"
   ],
   [
-    "Libya",
+    "Libye",
     "ly",
     "218"
   ],
@@ -683,7 +796,7 @@ var allCountries = [
     "423"
   ],
   [
-    "Lithuania",
+    "Lituanie",
     "lt",
     "370"
   ],
@@ -693,7 +806,7 @@ var allCountries = [
     "352"
   ],
   [
-    "Macau",
+    "Macao",
     "mo",
     "853"
   ],
@@ -708,7 +821,7 @@ var allCountries = [
     "265"
   ],
   [
-    "Malaysia",
+    "Malaisie",
     "my",
     "60"
   ],
@@ -723,12 +836,12 @@ var allCountries = [
     "223"
   ],
   [
-    "Malta",
+    "Malte",
     "mt",
     "356"
   ],
   [
-    "Marshall Islands",
+    "Îles Marshall",
     "mh",
     "692"
   ],
@@ -738,12 +851,12 @@ var allCountries = [
     "596"
   ],
   [
-    "Mauritania",
+    "Mauritanie",
     "mr",
     "222"
   ],
   [
-    "Mauritius",
+    "Maurice",
     "mu",
     "230"
   ],
@@ -752,20 +865,23 @@ var allCountries = [
     "yt",
     "262",
     1,
-    ["269", "639"]
+    [
+      "269",
+      "639"
+    ]
   ],
   [
-    "Mexico",
+    "Mexique",
     "mx",
     "52"
   ],
   [
-    "Micronesia",
+    "Micronésie",
     "fm",
     "691"
   ],
   [
-    "Moldova",
+    "Moldavie",
     "md",
     "373"
   ],
@@ -775,12 +891,12 @@ var allCountries = [
     "377"
   ],
   [
-    "Mongolia",
+    "Mongolie",
     "mn",
     "976"
   ],
   [
-    "Montenegro",
+    "Monténégro",
     "me",
     "382"
   ],
@@ -789,10 +905,12 @@ var allCountries = [
     "ms",
     "1",
     16,
-    ["664"]
+    [
+      "664"
+    ]
   ],
   [
-    "Morocco",
+    "Maroc",
     "ma",
     "212",
     0
@@ -803,12 +921,12 @@ var allCountries = [
     "258"
   ],
   [
-    "Myanmar (Burma)",
+    "Myanmar (Birmanie)",
     "mm",
     "95"
   ],
   [
-    "Namibia",
+    "Namibie",
     "na",
     "264"
   ],
@@ -818,22 +936,22 @@ var allCountries = [
     "674"
   ],
   [
-    "Nepal",
+    "Népal",
     "np",
     "977"
   ],
   [
-    "Netherlands",
+    "Pays-Bas",
     "nl",
     "31"
   ],
   [
-    "New Caledonia",
+    "Nouvelle-Calédonie",
     "nc",
     "687"
   ],
   [
-    "New Zealand",
+    "Nouvelle-Zélande",
     "nz",
     "64"
   ],
@@ -858,29 +976,31 @@ var allCountries = [
     "683"
   ],
   [
-    "Norfolk Island",
+    "Île Norfolk",
     "nf",
     "672"
   ],
   [
-    "North Korea",
+    "Corée du Nord",
     "kp",
     "850"
   ],
   [
-    "North Macedonia",
+    "Macédoine du Nord",
     "mk",
     "389"
   ],
   [
-    "Northern Mariana Islands",
+    "Îles Mariannes du Nord",
     "mp",
     "1",
     17,
-    ["670"]
+    [
+      "670"
+    ]
   ],
   [
-    "Norway",
+    "Norvège",
     "no",
     "47",
     0
@@ -896,12 +1016,12 @@ var allCountries = [
     "92"
   ],
   [
-    "Palau",
+    "Palaos",
     "pw",
     "680"
   ],
   [
-    "Palestine",
+    "Territoires palestiniens",
     "ps",
     "970"
   ],
@@ -911,7 +1031,7 @@ var allCountries = [
     "507"
   ],
   [
-    "Papua New Guinea",
+    "Papouasie-Nouvelle-Guinée",
     "pg",
     "675"
   ],
@@ -921,7 +1041,7 @@ var allCountries = [
     "595"
   ],
   [
-    "Peru",
+    "Pérou",
     "pe",
     "51"
   ],
@@ -931,7 +1051,7 @@ var allCountries = [
     "63"
   ],
   [
-    "Poland",
+    "Pologne",
     "pl",
     "48"
   ],
@@ -941,11 +1061,14 @@ var allCountries = [
     "351"
   ],
   [
-    "Puerto Rico",
+    "Porto Rico",
     "pr",
     "1",
     3,
-    ["787", "939"]
+    [
+      "787",
+      "939"
+    ]
   ],
   [
     "Qatar",
@@ -953,18 +1076,18 @@ var allCountries = [
     "974"
   ],
   [
-    "Réunion",
+    "La Réunion",
     "re",
     "262",
     0
   ],
   [
-    "Romania",
+    "Roumanie",
     "ro",
     "40"
   ],
   [
-    "Russia",
+    "Russie",
     "ru",
     "7",
     0
@@ -980,27 +1103,27 @@ var allCountries = [
     "685"
   ],
   [
-    "San Marino",
+    "Saint-Marin",
     "sm",
     "378"
   ],
   [
-    "São Tomé & Príncipe",
+    "Sao Tomé-et-Principe",
     "st",
     "239"
   ],
   [
-    "Saudi Arabia",
+    "Arabie saoudite",
     "sa",
     "966"
   ],
   [
-    "Senegal",
+    "Sénégal",
     "sn",
     "221"
   ],
   [
-    "Serbia",
+    "Serbie",
     "rs",
     "381"
   ],
@@ -1015,7 +1138,7 @@ var allCountries = [
     "232"
   ],
   [
-    "Singapore",
+    "Singapour",
     "sg",
     "65"
   ],
@@ -1024,45 +1147,47 @@ var allCountries = [
     "sx",
     "1",
     21,
-    ["721"]
+    [
+      "721"
+    ]
   ],
   [
-    "Slovakia",
+    "Slovaquie",
     "sk",
     "421"
   ],
   [
-    "Slovenia",
+    "Slovénie",
     "si",
     "386"
   ],
   [
-    "Solomon Islands",
+    "Îles Salomon",
     "sb",
     "677"
   ],
   [
-    "Somalia",
+    "Somalie",
     "so",
     "252"
   ],
   [
-    "South Africa",
+    "Afrique du Sud",
     "za",
     "27"
   ],
   [
-    "South Korea",
+    "Corée du Sud",
     "kr",
     "82"
   ],
   [
-    "South Sudan",
+    "Soudan du Sud",
     "ss",
     "211"
   ],
   [
-    "Spain",
+    "Espagne",
     "es",
     "34"
   ],
@@ -1072,50 +1197,56 @@ var allCountries = [
     "94"
   ],
   [
-    "St Barthélemy",
+    "Saint-Barthélemy",
     "bl",
     "590",
     1
   ],
   [
-    "St Helena",
+    "Sainte-Hélène",
     "sh",
     "290"
   ],
   [
-    "St Kitts & Nevis",
+    "Saint-Christophe-et-Niévès",
     "kn",
     "1",
     18,
-    ["869"]
+    [
+      "869"
+    ]
   ],
   [
-    "St Lucia",
+    "Sainte-Lucie",
     "lc",
     "1",
     19,
-    ["758"]
+    [
+      "758"
+    ]
   ],
   [
-    "St Martin",
+    "Saint-Martin",
     "mf",
     "590",
     2
   ],
   [
-    "St Pierre & Miquelon",
+    "Saint-Pierre-et-Miquelon",
     "pm",
     "508"
   ],
   [
-    "St Vincent & Grenadines",
+    "Saint-Vincent-et-les Grenadines",
     "vc",
     "1",
     20,
-    ["784"]
+    [
+      "784"
+    ]
   ],
   [
-    "Sudan",
+    "Soudan",
     "sd",
     "249"
   ],
@@ -1125,49 +1256,51 @@ var allCountries = [
     "597"
   ],
   [
-    "Svalbard & Jan Mayen",
+    "Svalbard et Jan Mayen",
     "sj",
     "47",
     1,
-    ["79"]
+    [
+      "79"
+    ]
   ],
   [
-    "Sweden",
+    "Suède",
     "se",
     "46"
   ],
   [
-    "Switzerland",
+    "Suisse",
     "ch",
     "41"
   ],
   [
-    "Syria",
+    "Syrie",
     "sy",
     "963"
   ],
   [
-    "Taiwan",
+    "Taïwan",
     "tw",
     "886"
   ],
   [
-    "Tajikistan",
+    "Tadjikistan",
     "tj",
     "992"
   ],
   [
-    "Tanzania",
+    "Tanzanie",
     "tz",
     "255"
   ],
   [
-    "Thailand",
+    "Thaïlande",
     "th",
     "66"
   ],
   [
-    "Timor-Leste",
+    "Timor oriental",
     "tl",
     "670"
   ],
@@ -1187,33 +1320,37 @@ var allCountries = [
     "676"
   ],
   [
-    "Trinidad & Tobago",
+    "Trinité-et-Tobago",
     "tt",
     "1",
     22,
-    ["868"]
+    [
+      "868"
+    ]
   ],
   [
-    "Tunisia",
+    "Tunisie",
     "tn",
     "216"
   ],
   [
-    "Turkey",
+    "Turquie",
     "tr",
     "90"
   ],
   [
-    "Turkmenistan",
+    "Turkménistan",
     "tm",
     "993"
   ],
   [
-    "Turks & Caicos Islands",
+    "Îles Turques-et-Caïques",
     "tc",
     "1",
     23,
-    ["649"]
+    [
+      "649"
+    ]
   ],
   [
     "Tuvalu",
@@ -1221,7 +1358,7 @@ var allCountries = [
     "688"
   ],
   [
-    "Uganda",
+    "Ouganda",
     "ug",
     "256"
   ],
@@ -1231,18 +1368,18 @@ var allCountries = [
     "380"
   ],
   [
-    "United Arab Emirates",
+    "Émirats arabes unis",
     "ae",
     "971"
   ],
   [
-    "United Kingdom",
+    "Royaume-Uni",
     "gb",
     "44",
     0
   ],
   [
-    "United States",
+    "États-Unis",
     "us",
     "1",
     0
@@ -1253,14 +1390,16 @@ var allCountries = [
     "598"
   ],
   [
-    "US Virgin Islands",
+    "Îles Vierges des États-Unis",
     "vi",
     "1",
     24,
-    ["340"]
+    [
+      "340"
+    ]
   ],
   [
-    "Uzbekistan",
+    "Ouzbékistan",
     "uz",
     "998"
   ],
@@ -1270,11 +1409,13 @@ var allCountries = [
     "678"
   ],
   [
-    "Vatican City",
+    "Vatican",
     "va",
     "39",
     1,
-    ["06698"]
+    [
+      "06698"
+    ]
   ],
   [
     "Venezuela",
@@ -1282,29 +1423,32 @@ var allCountries = [
     "58"
   ],
   [
-    "Vietnam",
+    "Viêt Nam",
     "vn",
     "84"
   ],
   [
-    "Wallis & Futuna",
+    "Wallis-et-Futuna",
     "wf",
     "681"
   ],
   [
-    "Western Sahara",
+    "Sahara occidental",
     "eh",
     "212",
     1,
-    ["5288", "5289"]
+    [
+      "5288",
+      "5289"
+    ]
   ],
   [
-    "Yemen",
+    "Yémen",
     "ye",
     "967"
   ],
   [
-    "Zambia",
+    "Zambie",
     "zm",
     "260"
   ],
@@ -1314,11 +1458,13 @@ var allCountries = [
     "263"
   ],
   [
-    "Åland Islands",
+    "Îles Åland",
     "ax",
     "358",
     1,
-    ["18"]
+    [
+      "18"
+    ]
   ]
 ];
 
